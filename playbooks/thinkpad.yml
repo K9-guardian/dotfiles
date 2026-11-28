@@ -1,8 +1,8 @@
 - hosts: localhost
   connection: local
   vars:
-    bash_extra_config: "../files/thinkpad/bash"
-    kitty_extra_config: "../files/thinkpad/kitty"
+    bash_extra_config: "../files/personal/bash"
+    kitty_extra_config: "../files/personal/kitty"
     neovim_extra_config: "../files/personal/neovim"
     extra_scripts:
       - "../files/personal/scripts"
