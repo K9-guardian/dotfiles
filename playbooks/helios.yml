@@ -14,6 +14,7 @@
     - { role: cargo, tags: cargo }
     - { role: kitty, tags: kitty }
     - { role: kde, tags: kde }
+    - { role: keyd, tags: keyd }
     - { role: zathura, tags: zathura }
     - { role: inkscape, tags: inkscape }
     - { role: oriedita, tags: oriedita }

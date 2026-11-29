@@ -1,0 +1,31 @@
+- name: Enable alternateved/keyd COPR repository
+  ansible.builtin.command:
+    cmd: dnf copr enable -y alternateved/keyd
+    creates: /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:alternateved:keyd.repo
+  become: true
+
+- name: Install keyd
+  include_tasks: "../../dotfiles-core/tasks/dnf.yml"
+  vars:
+    dnf_packages:
+      - keyd
+
+- name: Add user to keyd group
+  ansible.builtin.user:
+    name: "{{ ansible_facts.user_id }}"
+    groups: keyd
+    append: true
+  become: true
+
+- name: Copy base keyd configuration
+  ansible.builtin.copy:
+    src: default.conf
+    dest: /etc/keyd/default.conf
+    owner: root
+    group: root
+    mode: "0644"
+  become: true
+  notify: Restart keyd
+
+# use `flatpak-spawn --host keyd bind "capslock = kp0" && %command%; EXIT=$?; flatpak-spawn --host keyd reload; exit $EXIT`
+# in steam launch options to bind capslock to num0 for games.
