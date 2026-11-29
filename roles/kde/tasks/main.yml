@@ -17,7 +17,7 @@
   changed_when: false
 
 - name: Use k9 profile
-  when: "'k9' not in konsave_list.stdout"
+  when: "'No profile found' in konsave_list.stdout"
   block:
     - name: Import k9.knsv
       ansible.builtin.command:
