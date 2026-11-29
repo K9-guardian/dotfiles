@@ -3,6 +3,7 @@
   vars:
     dnf_packages:
       - zathura
+      - zathura-pdf-poppler
 
 - name: Ensure zathura config directory exists
   ansible.builtin.file:
