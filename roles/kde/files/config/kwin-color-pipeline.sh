@@ -1,0 +1,2 @@
+#!/bin/sh
+export KWIN_DRM_USE_COLOR_PIPELINE=1
