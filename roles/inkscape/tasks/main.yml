@@ -1,5 +1,5 @@
 - name: Install inkscape
-  include_tasks: "../../tasks/dnf.yml"
+  include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
       - inkscape
