@@ -30,7 +30,7 @@
 - name: Stow KDE session variables
   ansible.builtin.command:
     cmd: >
-      {{ ansible_facts.user_dir }}/.local/bin/stow --dotfiles --no-folding --adopt {{ stow_extra_args }}
+      {{ ansible_facts.user_dir }}/.local/bin/stow --dotfiles --no-folding {{ stow_extra_args }}
       --dir={{ role_path }}/files
       --target={{ ansible_facts.user_dir }}/.config/plasma-workspace/env/
       config
