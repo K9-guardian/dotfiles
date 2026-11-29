@@ -4,3 +4,6 @@ Neovim
 - Some way to use fzf-lua command_history? maybe something similar to our bash history
   - <C-h> from both normal mode and cmdline? and populate fzf with it?
 - Also want a way to take our current list of files in fzf-lua and quickly turn it into a list to live grep
+- BlinkCmp build? Not sure if we care about automating this issue
+
+Figure out the caps lock situation
