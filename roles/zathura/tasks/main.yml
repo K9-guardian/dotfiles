@@ -2,7 +2,7 @@
   include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
-      - racket
+      - zathura
 
 - name: Ensure zathura config directory exists
   ansible.builtin.file:

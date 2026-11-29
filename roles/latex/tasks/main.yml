@@ -1,8 +1,8 @@
-- name: Install latex
+- name: Install texlive
   include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
-      - racket
+      - texlive
 
 - name: Copy latexindent config
   template:

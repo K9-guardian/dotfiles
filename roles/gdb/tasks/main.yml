@@ -2,7 +2,7 @@
   include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
-      - racket
+      - gdb
 
 - name: Ensure gdb config directory exists
   ansible.builtin.file:
