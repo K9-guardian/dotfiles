@@ -27,5 +27,12 @@
   become: true
   notify: Restart keyd
 
-# use `flatpak-spawn --host keyd bind "capslock = kp0" && %command%; EXIT=$?; flatpak-spawn --host keyd reload; exit $EXIT`
+# give steam DBUS session access and use
+# `flatpak-spawn --host keyd bind "capslock = kp0" && %command%; EXIT=$?; flatpak-spawn --host keyd reload; exit $EXIT`
 # in steam launch options to bind capslock to num0 for games.
+
+# Some games need 500hz polling to play properly. This requires ratbagctl to lower the polling rate.
+# `flatpak-spawn --host ratbagctl 'Logitech G305' rate set 500; %command%; EXIT=$?; flatpak-spawn --host ratbagctl 'Logitech G305' rate set 1000; exit $EXIT`
+
+# The full launch options to cover both these configurations is
+# `flatpak-spawn --host keyd bind "capslock = kp0"; flatpak-spawn --host ratbagctl 'Logitech G305' rate set 500; %command%; EXIT=$?; flatpak-spawn --host keyd reload; flatpak-spawn --host ratbagctl 'Logitech G305' rate set 1000; exit $EXIT`
