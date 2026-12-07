@@ -3,6 +3,7 @@
   vars:
     bash_extra_config: "../files/personal/bash"
     kitty_extra_config: "../files/personal/kitty"
+    neovim_install_treesitter_deps: true
     neovim_extra_config: "../files/personal/neovim"
     extra_scripts:
       - "../files/personal/scripts"
