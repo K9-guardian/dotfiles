@@ -1,6 +1,7 @@
 - hosts: localhost
   connection: local
   vars:
+    neovim_install_treesitter_deps: true
     neovim_osc52_enabled: true
   roles:
     - { role: common,  tags: common  }
