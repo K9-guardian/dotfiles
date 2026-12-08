@@ -2,7 +2,7 @@
   include_tasks: "../../dotfiles-core/tasks/dnf.yml"
   vars:
     dnf_packages:
-      - texlive
+      - texlive-scheme-full
 
 - name: Copy latexindent config
   template:
